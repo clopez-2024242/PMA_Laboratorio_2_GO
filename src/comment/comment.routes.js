@@ -10,7 +10,7 @@ import {
 import {
     createCommentValidator,
     idParamValidator,
-} from './comment.validators.js';
+} from '../../middlewares/comment-validation.js';
 
 const router = Router();
 

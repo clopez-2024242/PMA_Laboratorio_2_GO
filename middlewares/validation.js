@@ -137,3 +137,20 @@ export const validateResetPassword = [
 
   handleValidationErrors,
 ];
+
+/**
+ * Validaciones para change password
+ */
+export const validateChangePassword = [
+  body('oldPassword')
+    .notEmpty()
+    .withMessage('La contraseña actual es obligatoria'),
+
+  body('newPassword')
+    .notEmpty()
+    .withMessage('La nueva contraseña es obligatoria')
+    .isLength({ min: 8 })
+    .withMessage('La nueva contraseña debe tener al menos 8 caracteres'),
+
+  handleValidationErrors,
+];

@@ -45,7 +45,7 @@ export const validateJWT = async (req, res, next) => {
 
     // Agregar el usuario al request
     req.user = user;
-    req.userId = user.Id.toString();
+    req.userId = user.userId;
 
     next();
   } catch (error) {
